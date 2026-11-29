@@ -4,6 +4,9 @@ dist/
 test-results/
 playwright-report/
 /docs/initial-design/
+/docs/irfankurnia-homepage.pdf
+/docs/finodus-full-case-study.pdf
+/docs/stratis-full-case-study.pdf
 .DS_Store
 .env
 .env.*
